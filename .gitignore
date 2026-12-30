@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Firebase credentials
+google-services.json
+serviceAccountKey.json
+firebase-adminsdk*.json
+
+# Android build files
+.gradle/
+build/
+local.properties
+
+# IDE files
+.idea/
+*.iml
+
+# Logs
+*.log
+npm-debug.log*
